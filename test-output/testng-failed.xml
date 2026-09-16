@@ -3,12 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.driversession.CreateFirstSession">
+      <class name="com.mobileElmentsScenario.Lock_UnlockDevice">
         <methods>
-          <include name="testDriverSession"/>
-          <include name="testSession"/>
+          <include name="testLock_Unlock_rotate"/>
         </methods>
-      </class> <!-- com.driversession.CreateFirstSession -->
+      </class> <!-- com.mobileElmentsScenario.Lock_UnlockDevice -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
